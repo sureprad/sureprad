@@ -1,12 +1,9 @@
-# Prad
+# Prad Sure
 
-An engineering leader building reliable, production-oriented AI systems.
+I build data platforms and analytics products, with a focus on reliable pipelines, trustworthy metrics, and production AI systems.
 
-I'm currently building around four areas:
+My experience includes data engineering and business intelligence at Amazon and Microsoft, as well as leading and developing engineering teams.
 
-- Durable agentic workflows
-- LLM evaluation and regression testing
-- Secure enterprise AI
-- Cost-efficient model routing
+I'm currently building a live video reliability platform that joins delayed streaming events and uses AI to generate interactive incident visualizations.
 
-My focus is on the engineering problems that turn probabilistic AI systems into systems organizations can actually operate: reliability, evaluation, observability, security, and economics.
+[LinkedIn](https://www.linkedin.com/in/prsure/)
